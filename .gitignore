@@ -1,0 +1,7 @@
+node_modules/
+mysql/
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+.DS_Store
+cypress/reports/

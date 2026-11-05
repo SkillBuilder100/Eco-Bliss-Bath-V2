@@ -1,0 +1,10 @@
+{
+  "valide": {
+    "email": "test2@test.fr",
+    "password": "testtest"
+  },
+  "inconnu": {
+    "email": "inconnu@test.fr",
+    "password": "mauvaismotdepasse"
+  }
+}

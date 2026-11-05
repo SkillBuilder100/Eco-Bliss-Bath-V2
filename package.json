@@ -1,0 +1,18 @@
+{
+  "name": "eco-bliss-bath-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tests automatisés Cypress du site Eco Bliss Bath",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test:api": "cypress run --spec \"cypress/e2e/api/**\"",
+    "test:smoke": "cypress run --spec cypress/e2e/smoke.cy.js",
+    "test:xss": "cypress run --spec cypress/e2e/xss.cy.js",
+    "test:fonctionnels": "cypress run --spec \"cypress/e2e/fonctionnels/**\""
+  },
+  "devDependencies": {
+    "cypress": "^16.2.1",
+    "cypress-mochawesome-reporter": "^5.0.0"
+  }
+}

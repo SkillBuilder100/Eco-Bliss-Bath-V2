@@ -1,0 +1,15 @@
+{
+  "disponible": {
+    "id": 5,
+    "name": "Poussière de lune",
+    "price": 9.99
+  },
+  "enRupture": {
+    "id": 4,
+    "name": "Chuchotements d'été",
+    "price": 37
+  },
+  "inexistant": {
+    "id": 99999
+  }
+}

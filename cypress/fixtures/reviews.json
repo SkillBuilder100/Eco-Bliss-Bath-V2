@@ -1,0 +1,12 @@
+{
+  "valide": {
+    "title": "Très bon savon",
+    "comment": "Parfum agréable, ne dessèche pas la peau.",
+    "rating": 5
+  },
+  "xss": {
+    "title": "Test XSS",
+    "comment": "<script>window.xssExecute = true</script><img src=x onerror=\"window.xssExecute = true\">",
+    "rating": 3
+  }
+}
