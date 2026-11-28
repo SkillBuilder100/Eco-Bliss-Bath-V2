@@ -1,0 +1,24 @@
+{
+  "name": "eco-bliss-bath-v2",
+  "version": "1.0.0",
+  "description": "<div align=\"center\">",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OpenClassrooms-Student-Center/Eco-Bliss-Bath-V2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/OpenClassrooms-Student-Center/Eco-Bliss-Bath-V2/issues"
+  },
+  "homepage": "https://github.com/OpenClassrooms-Student-Center/Eco-Bliss-Bath-V2#readme",
+  "devDependencies": {
+    "cypress": "^16.2.1"
+  }
+}
